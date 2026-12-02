@@ -40,11 +40,16 @@ for (const img of rawLocalImages) {
 const heroImage = uniqueImages[0] || page.image;
 const extraImages = uniqueImages.slice(1);
 
-// Group blocks into H2 sections for clean visual rhythm
+// Determine the primary section-heading tag for this page (h2 -> h3 -> h4)
+const hasH2 = blocks.some((b) => b.type === 'h2');
+const hasH3 = blocks.some((b) => b.type === 'h3');
+const splitTag: 'h2' | 'h3' | 'h4' = hasH2 ? 'h2' : hasH3 ? 'h3' : 'h4';
+
+// Group blocks into sections by the primary heading tag
 const sections: SectionGroup[] = [];
 let current: SectionGroup = { heading: null, blocks: [] };
 for (const b of blocks) {
-  if (b.type === 'h2' && b.html) {
+  if (b.type === splitTag && b.html) {
     if (current.heading !== null || current.blocks.length > 0) {
       sections.push(current);
     }
