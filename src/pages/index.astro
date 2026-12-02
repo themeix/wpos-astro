@@ -1,0 +1,413 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const capabilities = [
+  {
+    title: 'Werkt met iOS, Android en Windows',
+    desc: 'Gebruik WPOS op iPad, Android-tablets, Windows-kassa’s of bestaande pc’s. Flexibele inzetbaarheid zonder vendor lock-in.',
+  },
+  {
+    title: 'Offline mode',
+    desc: 'Blijf probleemloos verkopen en tickets afdrukken, zelfs wanneer de internetverbinding tijdelijk wegvalt. Alles synchroniseert achteraf automatisch.',
+  },
+  {
+    title: 'Analyse & Rapportering',
+    desc: 'Bekijk realtime omzetcijfers, btw-overzichten, topproducten en medewerkerprestaties vanuit één overzichtelijk dashboard.',
+  },
+  {
+    title: 'Geïntegreerde Betaalopties',
+    desc: 'Koppel rechtstreeks met Bancontact, Visa, Mastercard, Apple Pay, Payconiq en maaltijdcheques zonder bedragen dubbel in te tikken.',
+  },
+  {
+    title: 'Voorraadbeheer',
+    desc: 'Automatische voorraadafboeking per verkoop, meldingen bij lage stock, leveranciersbeheer en snelle inventarisatie.',
+  },
+  {
+    title: 'Integraties',
+    desc: 'Naadloze koppeling met uw webshop (WooCommerce, Shopify), boekhoudpakket, bestelzuilen en keukenschermen.',
+  },
+  {
+    title: 'Multi-store',
+    desc: 'Beheer meerdere vestigingen, prijzen, assortimenten en rapportages centraal vanuit één WPOS-account.',
+  },
+  {
+    title: 'Online Bestellen',
+    desc: 'Ontvang afhaal- en leveringsbestellingen via uw eigen webshop of de WPOS Foodapp rechtstreeks in de kassa en keuken.',
+  },
+];
+
+const webpanelCards = [
+  {
+    title: 'Analytische Rapporten',
+    desc: 'Krijg direct inzicht in dag-, week- en maandtotalen, marges, piekuren en Z-rapporten voor uw boekhouder.',
+  },
+  {
+    title: 'Beheer je klanten',
+    desc: 'Bouw klantenbestanden op met spaarpunten, kortingen, cadeaubonnen en persoonlijke aankoopgeschiedenis.',
+  },
+  {
+    title: 'Beheer je bedrijf op afstand',
+    desc: 'Pas menu’s, prijzen en artikelen aan van thuis uit of onderweg via het veilige WPOS cloud webpanel.',
+  },
+  {
+    title: 'Hardware Compatibiliteit',
+    desc: 'Combineer thermische printers, kassalades, barcode scanners, weegschalen en betaalterminals moeiteloos.',
+  },
+];
+
+const hardwareChecklist = [
+  'Thermische Printers',
+  'Labelprinters',
+  "All-in-one kassa's",
+  'Bestelzuilen',
+  'Kassalades',
+  'Barcode Scanners',
+  'Weegschalen',
+  'Media Schermen',
+];
+
+const seoCards = [
+  {
+    title: 'Kassasysteem voor Horeca',
+    href: '/kassasysteem-horeca/',
+    text: 'Van restaurant, brasserie en café tot frituur of foodtruck: WPOS biedt tafelplannen, rekeningen splitsen, KDS-keukenschermen en volledige GKS 2.0 conformiteit met Fiscale Data Module.',
+  },
+  {
+    title: 'Kassasysteem Winkel',
+    href: '/kassasysteem-winkel/',
+    text: 'Snel afrekenen met barcodescanning, variantenbeheer (maten en kleuren), klantenkaarten en directe synchronisatie met uw voorraad in één centrale omgeving.',
+  },
+  {
+    title: 'Kassasysteem Detailhandel',
+    href: '/kassasysteem-detailhandel/',
+    text: 'Ideaal voor kledingwinkels, bakkerijen, slagerijen, bloemenwinkels en speciaalzaken. Koppel weegschalen, labelprinters en webshops voor een feilloze omnichannel werking.',
+  },
+  {
+    title: 'POS Software',
+    href: '/pos-software/',
+    text: 'Onze cloud POS-software werkt intuïtief voor elke medewerker, draait op Android, Windows en iOS en groeit flexibel mee via huurformule vanaf €99/maand of aankoop.',
+  },
+];
+---
+
+<BaseLayout
+  title="WPOS Kassasysteem voor horeca, catering en retail"
+  description="Verken het kassasysteem voor horeca, catering en retail. Koppel eenvoudig je webshop. WPOS biedt o.a. kassa hardware, thermische printers."
+  slug="/"
+  pageType="home"
+>
+  <!-- 1. HERO SECTION -->
+  <section class="relative overflow-hidden bg-[#0e1115] pt-14 pb-20 md:pt-20 md:pb-28">
+    <div class="mx-auto max-w-[1220px] px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 space-y-6">
+        <h1 class="text-[36px] sm:text-[42px] md:text-[46px] font-bold leading-[1.15] text-[#e7ebef]">
+          Focus op je klanten met{' '}
+          <span class="wpos-gradient-text">Slimme Kassasystemen</span>{' '}
+          voor horeca en retail
+        </h1>
+        <p class="text-[18px] md:text-[20px] text-[#94a3b8] leading-relaxed">
+          All-in-one POS-hardware, intuïtieve cloudsoftware en directe Belgische ondersteuning. Kies voor kopen of huren vanaf €99/maand.
+        </p>
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a
+            href="/pos-hardware-kassasystemen/"
+            class="inline-flex items-center gap-2 rounded-full border-2 border-[#ee353b] px-7 py-3.5 text-[15px] font-semibold text-[#ee353b] hover:bg-[#ee353b] hover:text-white transition-all"
+          >
+            <span>Hardware</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a
+            href="/pos-software/"
+            class="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-[15px] font-semibold text-[#ee353b] hover:bg-[#e7ebef] transition-all"
+          >
+            <span>Software</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 relative flex items-center justify-center">
+        <div class="wpos-hero-glow absolute inset-0 rounded-full pointer-events-none"></div>
+        <img
+          src="/images/pos-terminal.png"
+          alt="WPOS Dual-Screen Touchscreen Kassasysteem"
+          class="relative z-10 w-full max-w-[500px] drop-shadow-2xl"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SECTOREN TAB SWITCHER -->
+  <section class="bg-[#0e1115] py-16 md:py-24 border-t border-white/5">
+    <div class="mx-auto max-w-[1220px] px-6">
+      <div class="text-center max-w-2xl mx-auto">
+        <p class="text-sm font-semibold uppercase tracking-widest text-[#ee353b]">Sectoren</p>
+        <h2 class="mt-2 text-[32px] md:text-[39px] font-bold text-[#e7ebef]">Kies uw sector</h2>
+
+        <div class="mt-7 inline-flex rounded-full bg-[#1f2124] p-1.5 border border-white/10">
+          <button
+            type="button"
+            data-sector-tab="horeca"
+            class="sector-tab-btn rounded-full px-7 py-2.5 text-[15px] font-semibold text-white wpos-gradient-btn cursor-pointer"
+          >
+            Horeca
+          </button>
+          <button
+            type="button"
+            data-sector-tab="retail"
+            class="sector-tab-btn rounded-full px-7 py-2.5 text-[15px] font-semibold text-[#94a3b8] hover:text-white transition-colors cursor-pointer"
+          >
+            Retail
+          </button>
+        </div>
+      </div>
+
+      <!-- Horeca Panel -->
+      <div id="sector-panel-horeca" class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center rounded-2xl bg-[#151921] border border-white/10 p-6 md:p-10">
+        <div class="lg:col-span-6 overflow-hidden rounded-xl">
+          <img src="/images/horeca-pos.jpg" alt="WPOS Kassasysteem voor Horeca" class="w-full h-[300px] md:h-[360px] object-cover" />
+        </div>
+        <div class="lg:col-span-6 space-y-5">
+          <h3 class="text-[28px] md:text-[33px] font-bold text-[#e7ebef]">Kassasysteem voor Horeca &amp; Catering</h3>
+          <p class="text-[17px] text-[#94a3b8] leading-relaxed">
+            Bedien uw gasten sneller met een overzichtelijk tafelplan, bestellingen per gang, directe keukenschermen (KDS) en draadloze handhelds. Volledig voorbereid op de Belgische GKS 2.0 (witte kassa) met Fiscale Data Module.
+          </p>
+          <a
+            href="/kassasysteem-horeca/"
+            class="inline-flex items-center gap-2 rounded-full wpos-gradient-btn px-7 py-3.5 text-[15px] font-semibold text-white"
+          >
+            <span>Leer meer</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Retail Panel -->
+      <div id="sector-panel-retail" class="hidden mt-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center rounded-2xl bg-[#151921] border border-white/10 p-6 md:p-10">
+        <div class="lg:col-span-6 overflow-hidden rounded-xl">
+          <img src="/images/retail-pos.jpg" alt="WPOS Kassasysteem voor Retail en Winkels" class="w-full h-[300px] md:h-[360px] object-cover" />
+        </div>
+        <div class="lg:col-span-6 space-y-5">
+          <h3 class="text-[28px] md:text-[33px] font-bold text-[#e7ebef]">Kassasysteem voor Retail &amp; Winkels</h3>
+          <p class="text-[17px] text-[#94a3b8] leading-relaxed">
+            Optimaliseer uw winkelvloer met razendsnelle barcodescanning, real-time voorraadbeheer, klantenkaarten en naadloze webshop-koppeling. Geschikt voor kledingwinkels, bakkerijen, slagerijen, kapsalons en speciaalzaken.
+          </p>
+          <a
+            href="/kassasysteem-winkel/"
+            class="inline-flex items-center gap-2 rounded-full wpos-gradient-btn px-7 py-3.5 text-[15px] font-semibold text-white"
+          >
+            <span>Leer meer</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CORE SOFTWARE & PLATFORM CAPABILITIES GRID -->
+  <section class="bg-[#0e1115] py-16 md:py-24">
+    <div class="mx-auto max-w-[1220px] px-6">
+      <div class="max-w-2xl mb-12">
+        <h2 class="text-[32px] md:text-[39px] font-bold text-[#e7ebef]">
+          Alles wat uw zaak nodig heeft in één krachtig kassasysteem
+        </h2>
+        <p class="mt-4 text-[18px] text-[#94a3b8]">
+          Betrouwbare software gebouwd voor snelheid op drukke momenten en volledig overzicht achteraf.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {capabilities.map((cap) => (
+          <div class="wpos-card-surface rounded-2xl p-7">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#ee353b]/15 text-[#ee353b]">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+            </div>
+            <h3 class="text-[22px] font-bold text-[#e7ebef] mb-2.5">{cap.title}</h3>
+            <p class="text-[16px] text-[#94a3b8] leading-relaxed">{cap.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. FULL-BLEED CRIMSON PRODUCT SHOWCASE BANNER -->
+  <section class="bg-[#ee353b] py-16 md:py-20">
+    <div class="mx-auto max-w-[1220px] px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-6 flex justify-center">
+        <img
+          src="/images/gadgets.png"
+          alt="WPOS Multi-device POS ecosysteem"
+          class="w-full max-w-[540px] drop-shadow-2xl"
+        />
+      </div>
+      <div class="lg:col-span-6 space-y-5 text-white">
+        <h2 class="text-[32px] md:text-[39px] font-bold text-white leading-tight">
+          Stroomlijn je retail of horeca operaties met WPOS
+        </h2>
+        <p class="text-[18px] text-white/95 leading-relaxed">
+          Koppel uw vaste kassa, mobiele handhelds, bestelzuilen, betaalterminals en webshop tot één vloeiend geheel. Minder fouten, kortere wachtrijen en meer omzet per klant.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. WEBPANEL & OPERATIONS HIGHLIGHTS -->
+  <section class="bg-[#0e1115] py-16 md:py-24">
+    <div class="mx-auto max-w-[1220px] px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <h2 class="text-[32px] md:text-[39px] font-bold text-[#e7ebef]">
+            Verkopen is eenvoudig met WPOS kassasysteem
+          </h2>
+          <p class="mt-3 text-[18px] text-[#94a3b8]">
+            Stuur uw volledige zaak aan via een overzichtelijk cloud webpanel.
+          </p>
+        </div>
+        <a
+          href="/kassasysteem-detailhandel/"
+          class="inline-flex items-center gap-2 self-start md:self-auto rounded-full bg-white px-7 py-3.5 text-[15px] font-semibold text-[#ee353b] hover:bg-[#e7ebef] transition-all shrink-0"
+        >
+          <span>Bekijk details</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {webpanelCards.map((card) => (
+          <div class="wpos-card-surface rounded-2xl p-8">
+            <h3 class="text-[24px] font-bold text-[#e7ebef] mb-3">{card.title}</h3>
+            <p class="text-[17px] text-[#94a3b8] leading-relaxed">{card.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. HARDWARE SHOWCASE SPLIT SECTION -->
+  <section class="bg-[#0e1115] py-16 md:py-24 border-t border-white/5">
+    <div class="mx-auto max-w-[1220px] px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 space-y-6">
+        <h2 class="text-[32px] md:text-[39px] font-bold text-[#e7ebef]">
+          Hardware horeca kassasysteem
+        </h2>
+        <p class="text-[18px] text-[#94a3b8] leading-relaxed">
+          Robuuste, spatwaterbestendige kassa-hardware speciaal geselecteerd voor intensief dagelijks gebruik aan de toog, in de keuken of op de winkelvloer.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+          {hardwareChecklist.map((item) => (
+            <div class="flex items-center gap-3 text-[16px] text-[#e2e8f0]">
+              <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#ee353b]/20 text-[#ee353b]">
+                <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </span>
+              <span>{item}</span>
+            </div>
+          ))}
+        </div>
+
+        <div class="pt-4">
+          <a
+            href="/pos-hardware-kassasystemen/"
+            class="inline-flex items-center gap-2 rounded-full border-2 border-[#ee353b] px-7 py-3.5 text-[15px] font-semibold text-[#ee353b] hover:bg-[#ee353b] hover:text-white transition-all"
+          >
+            <span>Bekijk details</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 flex justify-center">
+        <img src="/images/pos-terminal.png" alt="WPOS Hardware Kassasysteem" class="w-full max-w-[460px] drop-shadow-2xl" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. SUPPORT ALTERNATING SECTIONS -->
+  <section class="bg-[#0e1115] py-16 md:py-24 border-t border-white/5 space-y-20">
+    <!-- Hardware support -->
+    <div class="mx-auto max-w-[1220px] px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 overflow-hidden rounded-2xl border border-white/10">
+        <img src="/images/integrated-payment.jpg" alt="WPOS Hardware Support" class="w-full h-[320px] md:h-[380px] object-cover" />
+      </div>
+      <div class="lg:col-span-6 space-y-5">
+        <p class="italic font-semibold text-[#ee353b] text-[16px]">ondersteunen</p>
+        <h2 class="text-[30px] md:text-[36px] font-bold text-[#e7ebef]">Snelle Hardware Ondersteuning</h2>
+        <p class="text-[17px] text-[#94a3b8] leading-relaxed">
+          Een defecte printer of terminal mag uw zaak nooit stilleggen. Bij WPOS geniet u van directe omruilservice en cloud heractivatie op elk toestel.
+        </p>
+        <ul class="space-y-2.5 text-[16px] text-[#e2e8f0]">
+          <li class="flex items-start gap-3"><span class="text-[#ee353b] font-bold">•</span> Direct vervangtoestel bij hardwaredefect binnen formule</li>
+          <li class="flex items-start gap-3"><span class="text-[#ee353b] font-bold">•</span> Automatische back-up van uw assortiment in de cloud</li>
+          <li class="flex items-start gap-3"><span class="text-[#ee353b] font-bold">•</span> Compatibel met bestaande thermische printers &amp; scanners</li>
+          <li class="flex items-start gap-3"><span class="text-[#ee353b] font-bold">•</span> Persoonlijke installatie en configuratie op locatie</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Software support -->
+    <div class="mx-auto max-w-[1220px] px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 space-y-5 order-2 lg:order-1">
+        <p class="italic font-semibold text-[#ee353b] text-[16px]">ondersteunen</p>
+        <h2 class="text-[30px] md:text-[36px] font-bold text-[#e7ebef]">Persoonlijke Software Support</h2>
+        <p class="text-[17px] text-[#94a3b8] leading-relaxed">
+          Heeft u een vraag over btw-tarieven, het aanpassen van uw menu of het koppelen van een betaalterminal? Ons Belgische team kijkt direct met u mee via TeamViewer.
+        </p>
+        <ul class="space-y-2.5 text-[16px] text-[#e2e8f0]">
+          <li class="flex items-start gap-3"><span class="text-[#ee353b] font-bold">•</span> Rechtstreeks contact via telefoon, e-mail en WhatsApp</li>
+          <li class="flex items-start gap-3"><span class="text-[#ee353b] font-bold">•</span> Hulp op afstand via TeamViewer zonder wachttijden</li>
+          <li class="flex items-start gap-3"><span class="text-[#ee353b] font-bold">•</span> Automatische software-updates en fiscale conformiteit</li>
+          <li class="flex items-start gap-3"><span class="text-[#ee353b] font-bold">•</span> Opleiding voor u en uw personeel bij opstart</li>
+        </ul>
+      </div>
+      <div class="lg:col-span-6 overflow-hidden rounded-2xl border border-white/10 order-1 lg:order-2">
+        <img src="/images/support.jpg" alt="WPOS Software Support Team" class="w-full h-[320px] md:h-[380px] object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. SEO LONG-FORM CONTENT CARDS -->
+  <section class="bg-[#0e1115] py-16 md:py-24 border-t border-white/5">
+    <div class="mx-auto max-w-[1220px] px-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+      {seoCards.map((card) => (
+        <article class="wpos-card-surface rounded-2xl p-8 space-y-4">
+          <h3 class="text-[24px] font-bold text-[#e7ebef]">{card.title}</h3>
+          <p class="text-[16px] text-[#94a3b8] leading-relaxed">{card.text}</p>
+          <a href={card.href} class="inline-flex items-center gap-1.5 text-[15px] font-semibold text-[#ee353b] hover:underline">
+            <span>Meer over {card.title}</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const tabBtns = document.querySelectorAll<HTMLButtonElement>('.sector-tab-btn');
+  const panelHoreca = document.getElementById('sector-panel-horeca');
+  const panelRetail = document.getElementById('sector-panel-retail');
+
+  tabBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.sectorTab;
+      tabBtns.forEach((b) => {
+        b.classList.remove('wpos-gradient-btn', 'text-white');
+        b.classList.add('text-[#94a3b8]');
+      });
+      btn.classList.add('wpos-gradient-btn', 'text-white');
+      btn.classList.remove('text-[#94a3b8]');
+
+      if (target === 'horeca') {
+        panelHoreca?.classList.remove('hidden');
+        panelRetail?.classList.add('hidden');
+      } else {
+        panelRetail?.classList.remove('hidden');
+        panelHoreca?.classList.add('hidden');
+      }
+    });
+  });
+</script>

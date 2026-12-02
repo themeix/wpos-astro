@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wpos-bg: #0e1115;
+  --color-wpos-card: #1f2124;
+  --color-wpos-card-alt: #151921;
+  --color-wpos-red: #ee353b;
+  --color-wpos-red-hover: #ff474d;
+  --color-wpos-heading: #e7ebef;
+  --color-wpos-body: #e2e8f0;
+  --color-wpos-muted: #94a3b8;
+  --color-wpos-dim: #797979;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Inter Tight', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #0e1115;
+    color: #e2e8f0;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #0e1115;
+    color: #e2e8f0;
+    margin: 0;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: #e7ebef;
+    letter-spacing: -0.02em;
+  }
+}
+
+.wpos-gradient-text {
+  background: linear-gradient(135deg, #ee2737 0%, #e7ebef 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.wpos-gradient-btn {
+  background: linear-gradient(135deg, #ee2737 0%, #c82332 55%, #8f1d28 100%);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.wpos-gradient-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -6px rgba(238, 53, 59, 0.45);
+  filter: brightness(1.08);
+}
+
+.wpos-card-surface {
+  background-color: #1f2124;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 30px -12px rgba(255, 255, 255, 0.08);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.wpos-card-surface:hover {
+  border-color: rgba(238, 53, 59, 0.45);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px -10px rgba(238, 53, 59, 0.2);
+}
+
+.wpos-hero-glow {
+  background: radial-gradient(circle at 55% 50%, rgba(238, 53, 59, 0.26) 0%, rgba(238, 53, 59, 0.08) 42%, transparent 72%);
+}
