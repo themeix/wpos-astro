@@ -22,6 +22,15 @@ const pageHtml = "<div id=\"main-content\">\n\n\n\t\t\t\n\t\t\t\t<article id=\"p
 </BaseLayout>
 
 <script>
+  const counterData = [{"selector":".et_pb_number_counter_12","data":{"numberValue":{"desktop":{"value":"68%"}}}},{"selector":".et_pb_number_counter_13","data":{"numberValue":{"desktop":{"value":"40%"}}}},{"selector":".et_pb_number_counter_14","data":{"numberValue":{"desktop":{"value":"0 sec"}}}},{"selector":".et_pb_number_counter_15","data":{"numberValue":{"desktop":{"value":"100%"}}}}];
+  counterData.forEach((item: any) => {
+    const val = item?.data?.numberValue?.desktop?.value;
+    if (!val) return;
+    document.querySelectorAll(item.selector + ' .percent-value').forEach((el) => {
+      el.textContent = val;
+    });
+  });
+
 
 
   document.querySelectorAll('.et_pb_toggle_title').forEach((titleEl) => {
