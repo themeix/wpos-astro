@@ -16,8 +16,10 @@ const pageHtml = "<div id=\"main-content\">\n\n\n\t\t\t\n\t\t\t\t<article id=\"p
 >
   <link slot="head" rel="stylesheet" href="/css/divi-base.css" />
   <link slot="head" rel="stylesheet" href="/css/pages/kassasysteem-gent.css" />
-  <div id="et-boc" class="et-boc">
-    <Fragment set:html={pageHtml} />
+  <div id="page-container">
+    <div id="et-boc" class="et-boc">
+      <Fragment set:html={pageHtml} />
+    </div>
   </div>
 </BaseLayout>
 
