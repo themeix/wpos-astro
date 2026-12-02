@@ -80,6 +80,7 @@ const schemaGraph = rawSchemas && rawSchemas.length > 0
     ) : (
       <script type="application/ld+json" set:html={JSON.stringify(schemaGraph)} />
     )}
+    <slot name="head" />
   </head>
   <body class="min-h-screen flex flex-col bg-[#0e1115] text-[#e2e8f0]">
     <Header />

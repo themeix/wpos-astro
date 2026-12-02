@@ -3,10 +3,30 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import pages from '../data/pages.json';
 
 export function getStaticPaths() {
-  return pages.map((page) => ({
-    params: { slug: page.slug },
-    props: { page },
-  }));
+  const DEDICATED_SLUGS = new Set([
+    'bestelzuil',
+    'kassasysteem-antwerpen',
+    'kassasysteem-bakkerij',
+    'kassasysteem-brugge',
+    'kassasysteem-brussel',
+    'kassasysteem-dendermonde',
+    'kassasysteem-gent',
+    'kassasysteem-geraardsbergen-3',
+    'kassasysteem-kortrijk',
+    'kassasysteem-leuven',
+    'kassasysteem-lokeren',
+    'kassasysteem-oudenaarde',
+    'kassasysteem-pizzeria',
+    'kassasysteem-sint-niklaas',
+    'kds-keukenscherm-horeca',
+    'wpos-foodapp',
+  ]);
+  return pages
+    .filter((page) => !DEDICATED_SLUGS.has(page.slug))
+    .map((page) => ({
+      params: { slug: page.slug },
+      props: { page },
+    }));
 }
 
 interface ContentBlock {
