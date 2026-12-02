@@ -7,6 +7,7 @@ import { buildSchemaGraph, type SchemaOptions } from '../lib/schema';
 
 export interface Props extends SchemaOptions {
   includeLandingCss?: boolean;
+  rawSchemas?: string[];
 }
 
 const {
@@ -20,21 +21,24 @@ const {
   faqs,
   image,
   includeLandingCss = false,
+  rawSchemas,
 } = Astro.props;
 
 const canonicalUrl = slug === '/' ? `${SITE.url}/` : `${SITE.url}${slug}`;
 const ogImage = image || SITE.defaultOgImage;
-const schemaGraph = buildSchemaGraph({
-  title,
-  description,
-  slug,
-  pageType,
-  cityName,
-  price,
-  breadcrumbs,
-  faqs,
-  image: ogImage,
-});
+const schemaGraph = rawSchemas && rawSchemas.length > 0
+  ? null
+  : buildSchemaGraph({
+      title,
+      description,
+      slug,
+      pageType,
+      cityName,
+      price,
+      breadcrumbs,
+      faqs,
+      image: ogImage,
+    });
 ---
 
 <!doctype html>
@@ -71,7 +75,11 @@ const schemaGraph = buildSchemaGraph({
     />
 
     <!-- Structured Data (Schema.org JSON-LD) -->
-    <script type="application/ld+json" set:html={JSON.stringify(schemaGraph)} />
+    {rawSchemas && rawSchemas.length > 0 ? (
+      rawSchemas.map((raw) => <script type="application/ld+json" set:html={raw} />)
+    ) : (
+      <script type="application/ld+json" set:html={JSON.stringify(schemaGraph)} />
+    )}
   </head>
   <body class="min-h-screen flex flex-col bg-[#0e1115] text-[#e2e8f0]">
     <Header />
