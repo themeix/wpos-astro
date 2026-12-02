@@ -8,6 +8,7 @@ import { buildSchemaGraph, type SchemaOptions } from '../lib/schema';
 export interface Props extends SchemaOptions {
   includeLandingCss?: boolean;
   rawSchemas?: string[];
+  bodyClass?: string;
 }
 
 const {
@@ -22,6 +23,7 @@ const {
   image,
   includeLandingCss = false,
   rawSchemas,
+  bodyClass = '',
 } = Astro.props;
 
 const canonicalUrl = slug === '/' ? `${SITE.url}/` : `${SITE.url}${slug}`;
@@ -82,7 +84,7 @@ const schemaGraph = rawSchemas && rawSchemas.length > 0
     )}
     <slot name="head" />
   </head>
-  <body class="min-h-screen flex flex-col bg-[#0e1115] text-[#e2e8f0]">
+  <body class={`min-h-screen flex flex-col bg-[#0e1115] text-[#e2e8f0] ${bodyClass}`}>
     <Header />
     <div class="flex-1">
       <slot />
