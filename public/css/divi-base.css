@@ -1,3 +1,4 @@
+@layer theme, base, divi, components, utilities;
 
 @layer divi {
 
@@ -22,6 +23,7 @@ a,abbr,acronym,address,applet,b,big,blockquote,body,center,cite,code,dd,del,dfn,
 
 
 #et-boc .et_animated { opacity: 1 !important; animation: none !important; }
+#et-boc .et_pb_number_counter, #et-boc .et_pb_number_counter .percent { opacity: 1 !important; visibility: visible !important; display: block !important; }
 #et-boc .et_pb_toggle_close .et_pb_toggle_content { display: none !important; }
 
 }
