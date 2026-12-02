@@ -21,6 +21,7 @@ a,abbr,acronym,address,applet,b,big,blockquote,body,center,cite,code,dd,del,dfn,
 /*# sourceURL=global-styles-inline-css */
 
 
+#et-boc .et_animated { opacity: 1 !important; animation: none !important; }
 #et-boc .et_pb_toggle_close .et_pb_toggle_content { display: none !important; }
 
 }
