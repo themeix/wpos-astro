@@ -29,23 +29,20 @@ const rawLocalImages: string[] = (page as any).localImages || [];
 const uniqueImages: string[] = [];
 const seenBases = new Set<string>();
 for (const img of rawLocalImages) {
-  const base = img.replace(/-\d+x\d+(?=\.[a-z]+$)/i, '').replace(/^[a-f0-9]{6}-/, '');
-  const norm = base.replace(/^\/images\/wp\/[a-f0-9]{6}-/, '').replace(/-\d+x\d+(?=\.[a-z]+$)/i, '');
+  const norm = img
+    .replace(/^\/images\/wp\/[a-f0-9]{6}-/, '')
+    .replace(/-\d+x\d+(?=\.[a-z]+$)/i, '');
   if (!seenBases.has(norm)) {
     seenBases.add(norm);
     uniqueImages.push(img);
   }
 }
 
-const heroImage = uniqueImages[0] || page.image;
-const extraImages = uniqueImages.slice(1);
-
 // Determine the primary section-heading tag for this page (h2 -> h3 -> h4)
 const hasH2 = blocks.some((b) => b.type === 'h2');
 const hasH3 = blocks.some((b) => b.type === 'h3');
 const splitTag: 'h2' | 'h3' | 'h4' = hasH2 ? 'h2' : hasH3 ? 'h3' : 'h4';
 
-// Group blocks into sections by the primary heading tag
 const sections: SectionGroup[] = [];
 let current: SectionGroup = { heading: null, blocks: [] };
 for (const b of blocks) {
@@ -62,23 +59,24 @@ if (current.heading !== null || current.blocks.length > 0) {
   sections.push(current);
 }
 
-const benefits = [
-  'Cloud POS-software compatibel met Android, Windows & iOS',
-  'Belgische GKS 2.0 & Fiscale Data Module (FDM) ondersteuning',
-  'Koppeling met Bancontact, Payconiq, betaalterminals & webshop',
-  'Kopen of all-in huren vanaf €99/maand excl. btw',
-  'Persoonlijke installatie en snelle support vanuit België',
-];
+// Find the first 2 substantial sections (with headings) to pair with uniqueImages[0] and uniqueImages[1]
+const imageTargets = new Map<number, string>();
+let imgCursor = 0;
+for (let i = 0; i < sections.length && imgCursor < uniqueImages.length; i++) {
+  if (sections[i].heading || sections.length === 1) {
+    imageTargets.set(i, uniqueImages[imgCursor]);
+    imgCursor++;
+  }
+}
 
 const relatedLinks = [
-  { label: 'Kassasysteem Huren (vanaf €99/m)', href: '/kassasysteem-huren/' },
+  { label: 'Kassasysteem Huren', href: '/kassasysteem-huren/' },
   { label: 'Kassasysteem Kopen', href: '/kassasysteem-kopen/' },
   { label: 'Kassasysteem Horeca', href: '/kassasysteem-horeca/' },
   { label: 'Kassasysteem Winkel', href: '/kassasysteem-winkel/' },
-  { label: 'Android Kassasysteem', href: '/android-kassasysteem/' },
-  { label: 'Windows Kassasysteem', href: '/windows-kassasysteem/' },
-  { label: 'POS Hardware Overzicht', href: '/pos-hardware-kassasystemen/' },
-  { label: 'Vrijblijvende Offerte', href: '/offerte/' },
+  { label: 'POS Hardware', href: '/pos-hardware-kassasystemen/' },
+  { label: 'POS Software', href: '/pos-software/' },
+  { label: 'Offerte aanvragen', href: '/offerte/' },
 ];
 ---
 
@@ -94,220 +92,150 @@ const relatedLinks = [
     { name: page.category, url: page.fullSlug },
   ]}
 >
-  <!-- Hero Banner -->
-  <section class="relative overflow-hidden bg-[#0e1115] pt-12 pb-16 md:pt-16 md:pb-20 border-b border-white/5">
-    <div class="mx-auto max-w-[1220px] px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-      <div class="lg:col-span-6 space-y-5">
-        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-[13px] text-[#94a3b8]">
-          <a href="/" class="hover:text-[#ee353b] transition-colors">Home</a>
-          <span>/</span>
-          <span class="text-[#ee353b] font-medium">{page.category}</span>
-        </nav>
+  <!-- Centered Gradient Hero (Matching wpos.be subpages) -->
+  <section class="relative overflow-hidden bg-[#0e1115] pt-14 pb-12 md:pt-20 md:pb-16 border-b border-white/5">
+    <div class="wpos-hero-glow absolute inset-0 pointer-events-none opacity-60"></div>
+    <div class="relative z-10 mx-auto max-w-[1140px] px-6 text-center space-y-4">
+      <nav aria-label="Breadcrumb" class="flex items-center justify-center gap-2 text-[14px] text-[#94a3b8]">
+        <a href="/" class="hover:text-[#ee353b] transition-colors">Home</a>
+        <span>/</span>
+        <span class="text-[#ee353b] font-medium">{page.slug.replace(/-/g, ' ')}</span>
+      </nav>
 
-        <h1 class="text-[32px] sm:text-[38px] md:text-[44px] font-bold leading-[1.15] text-[#e7ebef]">
-          {page.h1}
-        </h1>
+      <h1 class="text-[34px] sm:text-[42px] md:text-[48px] font-bold leading-[1.15] wpos-gradient-text">
+        {page.h1}
+      </h1>
 
-        <p class="text-[17px] md:text-[19px] text-[#94a3b8] leading-relaxed">
+      {page.description && (
+        <p class="mx-auto max-w-2xl text-[17px] md:text-[19px] text-[#94a3b8] leading-relaxed">
           {page.description}
         </p>
-
-        {page.pageType !== 'legal' && (
-          <div class="flex flex-wrap items-center gap-4 pt-2">
-            <a
-              href="/offerte/"
-              class="inline-flex items-center gap-2 rounded-full wpos-gradient-btn px-7 py-3.5 text-[15px] font-semibold text-white"
-            >
-              <span>Offerte aanvragen</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-            <a
-              href="#Contact"
-              class="inline-flex items-center gap-2 rounded-full border-2 border-[#ee353b] px-7 py-3.5 text-[15px] font-semibold text-[#ee353b] hover:bg-[#ee353b] hover:text-white transition-all"
-            >
-              <span>Contacteer ons</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        )}
-      </div>
-
-      <div class="lg:col-span-6 relative flex justify-center">
-        <div class="wpos-hero-glow absolute inset-0 rounded-full pointer-events-none"></div>
-        <img
-          src={heroImage}
-          alt={page.h1}
-          class="relative z-10 w-full max-w-[500px] max-h-[380px] rounded-2xl border border-white/10 object-cover shadow-2xl"
-        />
-      </div>
+      )}
     </div>
   </section>
 
-  <!-- Main Content Sections (100% Exact Copy + Real Page Images) -->
-  <section class="bg-[#0e1115] py-14 md:py-20">
-    <div class="mx-auto max-w-[1220px] px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-8 space-y-8 wpos-prose">
-        {sections.length > 0 ? (
-          sections.map((sec, idx) => {
-            const pairedImage = idx > 0 ? extraImages[idx - 1] : undefined;
+  <!-- Open Editorial Content & Alternating Image Splits -->
+  <main class="bg-[#0e1115] py-12 md:py-16">
+    <div class="mx-auto max-w-[1140px] px-6 space-y-14 wpos-prose">
+      {sections.length > 0 ? (
+        sections.map((sec, idx) => {
+          const pairedImage = imageTargets.get(idx);
+          const imageLeft = idx % 2 === 1;
+
+          if (pairedImage) {
             return (
-              <article class="rounded-2xl bg-[#151921] border border-white/10 p-7 md:p-9 space-y-5 shadow-lg">
-                {sec.heading && (
-                  <div class="border-b border-white/10 pb-4">
-                    <h2 class="text-[24px] md:text-[28px] font-bold text-[#e7ebef]" set:html={sec.heading} />
-                  </div>
-                )}
+              <section class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center py-4">
+                <div class={`lg:col-span-6 space-y-4 ${imageLeft ? 'lg:order-2' : ''}`}>
+                  {sec.heading && (
+                    <h2 class="text-[26px] md:text-[32px] font-bold text-[#e7ebef] leading-tight" set:html={sec.heading} />
+                  )}
+                  {sec.blocks.map((block) => {
+                    if (block.type === 'h3') return <h3 class="pt-2 text-[20px] font-bold text-[#e7ebef]" set:html={block.html} />;
+                    if (block.type === 'h4') return <h4 class="pt-1 text-[18px] font-semibold text-white" set:html={block.html} />;
+                    if (block.type === 'ul' && block.items) {
+                      return (
+                        <ul class="space-y-2.5 text-[16px] md:text-[17px] text-[#cbd5e1]">
+                          {block.items.map((item) => (
+                            <li class="flex items-start gap-3">
+                              <span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#ee353b]"></span>
+                              <span set:html={item} />
+                            </li>
+                          ))}
+                        </ul>
+                      );
+                    }
+                    if (block.type === 'ol' && block.items) {
+                      return (
+                        <ol class="space-y-2 pl-5 list-decimal text-[16px] md:text-[17px] text-[#cbd5e1] marker:text-[#ee353b]">
+                          {block.items.map((item) => <li set:html={item} />)}
+                        </ol>
+                      );
+                    }
+                    return <p class="text-[16px] md:text-[17px] text-[#cbd5e1] leading-relaxed" set:html={block.html} />;
+                  })}
+                </div>
 
-                {pairedImage ? (
-                  <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
-                    <div class={`md:col-span-7 space-y-4 ${idx % 2 === 0 ? 'md:order-2' : ''}`}>
-                      {sec.blocks.map((block) => {
-                        if (block.type === 'h3') return <h3 class="pt-2 text-[20px] font-bold text-[#e7ebef]" set:html={block.html} />;
-                        if (block.type === 'h4') return <h4 class="pt-1 text-[17px] font-semibold text-white" set:html={block.html} />;
-                        if (block.type === 'ul' && block.items) {
-                          return (
-                            <ul class="space-y-2.5 text-[16px] text-[#cbd5e1]">
-                              {block.items.map((item) => (
-                                <li class="flex items-start gap-2.5">
-                                  <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#ee353b]"></span>
-                                  <span set:html={item} />
-                                </li>
-                              ))}
-                            </ul>
-                          );
-                        }
-                        if (block.type === 'ol' && block.items) {
-                          return (
-                            <ol class="space-y-2 pl-5 list-decimal text-[16px] text-[#cbd5e1] marker:text-[#ee353b]">
-                              {block.items.map((item) => <li set:html={item} />)}
-                            </ol>
-                          );
-                        }
-                        return <p class="text-[16px] text-[#cbd5e1] leading-relaxed" set:html={block.html} />;
-                      })}
-                    </div>
-                    <div class={`md:col-span-5 ${idx % 2 === 0 ? 'md:order-1' : ''}`}>
-                      <img
-                        src={pairedImage}
-                        alt={page.h1}
-                        class="w-full rounded-xl border border-white/10 object-cover shadow-md"
-                        loading="lazy"
-                      />
-                    </div>
+                <div class={`lg:col-span-6 ${imageLeft ? 'lg:order-1' : ''}`}>
+                  <div class="overflow-hidden rounded-2xl border border-[#ee353b]/30 bg-[#151921] shadow-2xl">
+                    <img
+                      src={pairedImage}
+                      alt={page.h1}
+                      class="w-full max-h-[420px] object-cover"
+                      loading={idx === 0 ? 'eager' : 'lazy'}
+                    />
                   </div>
-                ) : (
-                  <div class="space-y-4">
-                    {sec.blocks.map((block) => {
-                      if (block.type === 'h3') return <h3 class="pt-2 text-[20px] md:text-[22px] font-bold text-[#e7ebef]" set:html={block.html} />;
-                      if (block.type === 'h4') return <h4 class="pt-1 text-[18px] font-semibold text-white" set:html={block.html} />;
-                      if (block.type === 'ul' && block.items) {
-                        return (
-                          <ul class="space-y-2.5 text-[16px] md:text-[17px] text-[#cbd5e1]">
-                            {block.items.map((item) => (
-                              <li class="flex items-start gap-2.5">
-                                <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#ee353b]"></span>
-                                <span set:html={item} />
-                              </li>
-                            ))}
-                          </ul>
-                        );
-                      }
-                      if (block.type === 'ol' && block.items) {
-                        return (
-                          <ol class="space-y-2 pl-5 list-decimal text-[16px] md:text-[17px] text-[#cbd5e1] marker:text-[#ee353b]">
-                            {block.items.map((item) => <li set:html={item} />)}
-                          </ol>
-                        );
-                      }
-                      return <p class="text-[16px] md:text-[17px] text-[#cbd5e1] leading-relaxed" set:html={block.html} />;
-                    })}
-                  </div>
-                )}
-              </article>
+                </div>
+              </section>
             );
-          })
-        ) : (
-          <article class="rounded-2xl bg-[#151921] border border-white/10 p-8 space-y-4">
-            {page.paragraphs.map((p) => (
-              <p class="text-[16px] md:text-[17px] text-[#cbd5e1] leading-relaxed">{p}</p>
-            ))}
-          </article>
-        )}
-      </div>
+          }
 
-      <!-- Sticky Sidebar -->
-      <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-28">
-        {page.pageType !== 'legal' && (
-          <div class="wpos-card-surface rounded-2xl p-7 space-y-4">
-            <p class="text-xs font-semibold uppercase tracking-widest text-[#ee353b]">Waarom WPOS</p>
-            <h3 class="text-[20px] font-bold text-[#e7ebef]">Voordelen voor uw zaak</h3>
-            <ul class="space-y-3 text-[15px] text-[#cbd5e1]">
-              {benefits.map((b) => (
-                <li class="flex items-start gap-2.5">
-                  <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#ee353b]"></span>
-                  <span>{b}</span>
-                </li>
-              ))}
-            </ul>
-            <a
-              href="/offerte/"
-              class="mt-4 block w-full rounded-full wpos-gradient-btn py-3 text-center text-[14px] font-semibold text-white"
-            >
-              Vraag een demo of offerte
-            </a>
-          </div>
-        )}
+          return (
+            <section class="max-w-4xl space-y-4">
+              {sec.heading && (
+                <h2 class="text-[24px] md:text-[30px] font-bold text-[#e7ebef] leading-tight" set:html={sec.heading} />
+              )}
+              {sec.blocks.map((block) => {
+                if (block.type === 'h3') return <h3 class="pt-2 text-[20px] font-bold text-[#e7ebef]" set:html={block.html} />;
+                if (block.type === 'h4') return <h4 class="pt-1 text-[18px] font-semibold text-white" set:html={block.html} />;
+                if (block.type === 'ul' && block.items) {
+                  return (
+                    <ul class="space-y-2.5 text-[16px] md:text-[17px] text-[#cbd5e1]">
+                      {block.items.map((item) => (
+                        <li class="flex items-start gap-3">
+                          <span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#ee353b]"></span>
+                          <span set:html={item} />
+                        </li>
+                      ))}
+                    </ul>
+                  );
+                }
+                if (block.type === 'ol' && block.items) {
+                  return (
+                    <ol class="space-y-2 pl-5 list-decimal text-[16px] md:text-[17px] text-[#cbd5e1] marker:text-[#ee353b]">
+                      {block.items.map((item) => <li set:html={item} />)}
+                    </ol>
+                  );
+                }
+                return <p class="text-[16px] md:text-[17px] text-[#cbd5e1] leading-relaxed" set:html={block.html} />;
+              })}
+            </section>
+          );
+        })
+      ) : (
+        <section class="max-w-4xl space-y-4">
+          {page.paragraphs.map((p) => (
+            <p class="text-[16px] md:text-[17px] text-[#cbd5e1] leading-relaxed">{p}</p>
+          ))}
+        </section>
+      )}
 
-        <div class="wpos-card-surface rounded-2xl p-7 space-y-3">
-          <p class="text-xs font-semibold uppercase tracking-widest text-[#ee353b]">WPOS Ecosysteem</p>
-          <ul class="space-y-2 text-[14px]">
+      <!-- Compact Ecosystem Links -->
+      {page.pageType !== 'legal' && (
+        <div class="border-t border-white/10 pt-10">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="text-xs font-semibold uppercase tracking-widest text-[#94a3b8] mr-2">Gerelateerd:</span>
             {relatedLinks.map((link) => (
-              <li>
-                <a href={link.href} class="flex items-center justify-between py-1 text-[#cbd5e1] hover:text-[#ee353b] transition-colors">
-                  <span>{link.label}</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </li>
+              <a
+                href={link.href}
+                class="rounded-full border border-white/15 bg-[#151921] px-4 py-2 text-[13px] font-medium text-[#e2e8f0] hover:border-[#ee353b] hover:text-[#ee353b] transition-colors no-underline!"
+              >
+                {link.label}
+              </a>
             ))}
-          </ul>
+          </div>
         </div>
-      </aside>
+      )}
     </div>
-  </section>
-
-  <!-- Crimson CTA Banner -->
-  {page.pageType !== 'legal' && (
-    <section class="bg-[#ee353b] py-12 md:py-16">
-      <div class="mx-auto max-w-[1220px] px-6 flex flex-col md:flex-row items-center justify-between gap-6">
-        <div class="space-y-2 text-center md:text-left">
-          <h2 class="text-[26px] md:text-[32px] font-bold text-white">
-            Klaar voor een slim WPOS kassasysteem?
-          </h2>
-          <p class="text-[17px] text-white/90">
-            Vraag een vrijblijvende offerte of demo aan en ontdek de juiste formule voor uw onderneming.
-          </p>
-        </div>
-        <div class="flex flex-wrap items-center gap-4 shrink-0">
-          <a
-            href="/offerte/"
-            class="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-[15px] font-semibold text-[#ee353b] hover:bg-[#e7ebef] transition-all"
-          >
-            <span>Offerte aanvragen</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </div>
-    </section>
-  )}
+  </main>
 </BaseLayout>
 
 <style>
   .wpos-prose :global(a) {
     color: #ee353b;
-    text-decoration: underline;
-    text-underline-offset: 3px;
+    text-decoration: none;
   }
   .wpos-prose :global(a:hover) {
-    color: #ff474d;
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
 </style>

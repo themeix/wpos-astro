@@ -25,14 +25,6 @@
     "image": "/images/wp/9b2087-retail-bg.jpg",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ all-in-one-kassa-hardware"
-      },
-      {
         "type": "h4",
         "html": "Wat is all-in-one kassa hardware?"
       },
@@ -587,14 +579,6 @@
     "image": "/images/wp/c681d7-retail1.jpg",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ betaalterminal"
-      },
-      {
         "type": "h4",
         "html": "Betaalterminal kopen? WPOS heeft dé oplossing voor jouw zaak!"
       },
@@ -722,7 +706,7 @@
       },
       {
         "type": "p",
-        "html": "Met een <a href=\"applewebdata://C58A484A-0A48-41C4-8027-B7BEDEFCE7E8/touchscreen\">touchscreen kassa</a> van <a href=\"/\">WPOS</a> wordt het afrekenen nog eenvoudiger. Of je nu een restaurant, een <a href=\"/kassasysteem-winkel/\">winkel kassasysteem</a> of mobiele onderneming hebt, onze oplossingen zijn volledig aanpasbaar aan jouw behoeften. Wij zorgen ervoor dat jouw betaal terminal en <a href=\"/\">kassasysteem</a> perfect samenwerken, zodat jij je kunt concentreren op het bedienen van je klanten."
+        "html": "Met een <a href=\"/touchscreen/\">touchscreen kassa</a> van <a href=\"/\">WPOS</a> wordt het afrekenen nog eenvoudiger. Of je nu een restaurant, een <a href=\"/kassasysteem-winkel/\">winkel kassasysteem</a> of mobiele onderneming hebt, onze oplossingen zijn volledig aanpasbaar aan jouw behoeften. Wij zorgen ervoor dat jouw betaal terminal en <a href=\"/\">kassasysteem</a> perfect samenwerken, zodat jij je kunt concentreren op het bedienen van je klanten."
       },
       {
         "type": "p",
@@ -823,14 +807,6 @@
     "category": "Veelgestelde Vragen",
     "image": "/images/pos-terminal.png",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ faq"
-      },
       {
         "type": "p",
         "html": "Met de FAQ's van WPOS krijg je direct antwoord op de meest gestelde vragen."
@@ -966,14 +942,6 @@
     "category": "POS Software & Systemen",
     "image": "/images/wp/a9c190-kassa-2dehands.png",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ fiscale-data-module"
-      },
       {
         "type": "h4",
         "html": "Wat is de Fiscale Data Module 2.0 en waarom is het belangrijk voor jouw zaak?"
@@ -1123,14 +1091,6 @@
     "category": "POS Software & Systemen",
     "image": "/images/wp/c985c8-Android-Kassasysteem111.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ geregistreerd-kassasysteem-asysteem"
-      },
       {
         "type": "h4",
         "html": "Waarom je een geregistreerd kassasysteem nodig hebt Wat is een geregistreerd kassasysteem 2.0?"
@@ -1419,14 +1379,6 @@
     "image": "/images/wp/2114c0-I-pad-kkaysestrem.webp",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ ipad-kassasysteem"
-      },
-      {
         "type": "h4",
         "html": "Wat maakt een iPad kassasysteem uniek?"
       },
@@ -1579,14 +1531,6 @@
     "image": "/images/wp/a9c190-kassa-2dehands.png",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassa-2dehands"
-      },
-      {
         "type": "h4",
         "html": "Kassa 2dehands: voordelig en betrouwbaar"
       },
@@ -1717,14 +1661,6 @@
     "category": "Regio Aalst",
     "image": "/images/wp/af4d59-Kassasysteem-Aalst-removebg-.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-aalst"
-      },
       {
         "type": "h2",
         "html": "Efficiëntie en Klanttevredenheid in Aalst"
@@ -2924,14 +2860,6 @@
     "image": "/images/wp/24912c-Kassasystemen-Bloemenwinkel.webp",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-bloemenwinkel"
-      },
-      {
         "type": "h4",
         "html": "Kassasysteem bloemenwinkel: de ideale oplossing voor bloemisten"
       },
@@ -3083,14 +3011,6 @@
     "category": "Regio Brakel",
     "image": "/images/wp/aa3e40-kassasysteem-brakel-removebg.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-brakel/"
-      },
       {
         "type": "p",
         "html": "Het WPOS cloud-kassasysteem Brakel is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Brakel direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Brakel zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan de kassa, maar ook draadloos via WiFi is een optie."
@@ -4013,14 +3933,6 @@
     "blocks": [
       {
         "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-denderleeuw"
-      },
-      {
-        "type": "p",
         "html": "Het WPOS cloud-kassasysteem Denderleeuw is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner en lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Denderleeuw direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Denderleeuw zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan het kassasysteem Denderleeuw, maar ook draadloos via WiFi is een optie."
       }
     ],
@@ -4501,14 +4413,6 @@
     "image": "/images/wp/d220bf-kassasysteem-detailhandel-scaled.jpg",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-detailhandel"
-      },
-      {
         "type": "h4",
         "html": "Optimaliseer je winkel met het beste kassasysteem detailhandel"
       },
@@ -4644,14 +4548,6 @@
     "blocks": [
       {
         "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-erpe-mere"
-      },
-      {
-        "type": "p",
         "html": "Het WPOS cloud-kassasysteem Erpe-Mere is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Erpe-Mere direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Erpe-Mere zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan de kassa, maar ook draadloos via WiFi is een optie."
       }
     ],
@@ -4690,14 +4586,6 @@
     "category": "Retail & Speciaalzaak",
     "image": "/images/wp/389639-mechanic-using-laptop.jpg",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-fietsenwinkel"
-      },
       {
         "type": "h4",
         "html": "Efficiënt werken met een kassasysteem voor je fietsenwinkel"
@@ -4842,14 +4730,6 @@
     "category": "Sectoren",
     "image": "/images/wp/e55345-kassasysteem-foodtruck-1.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-foodtruck"
-      },
       {
         "type": "h4",
         "html": "Ultieme Geheimen voor Foodtruck Succes: maximaliseer je winst met Kassasysteem Foodtruck!"
@@ -5021,14 +4901,6 @@
     "category": "Horeca & Food",
     "image": "/images/wp/d65649-Kassaysteem-frituur.jpg",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-frituur"
-      },
       {
         "type": "h4",
         "html": "Verbeter je omzet met kassasysteem frituur"
@@ -5257,14 +5129,6 @@
     "category": "Regio Galmaarden",
     "image": "/images/wp/52af54-Kassasysteem-Galmaarden-removebg.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-galmaarden"
-      },
       {
         "type": "p",
         "html": "Het WPOS cloud-kassasysteem Galmaarden is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Galmaarden direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Galmaarden zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan de kassa, maar ook draadloos via WiFi is een optie."
@@ -5738,14 +5602,6 @@
     "category": "Regio Geraardsbergen",
     "image": "/images/wp/51b452-Kassasysteem-geraardsbergen-removebg.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-geraardsbergen"
-      },
       {
         "type": "p",
         "html": "Het WPOS cloud-kassasysteem Geraardsbergen is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Geraardsbergen direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Geraardsbergen zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan de kassa, maar ook draadloos via WiFi is een optie."
@@ -6224,14 +6080,6 @@
     "image": "/images/wp/af4d59-Kassasysteem-Aalst-removebg-.webp",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-gooik"
-      },
-      {
         "type": "h2",
         "html": "Wat is een kassasysteem?"
       },
@@ -6274,14 +6122,6 @@
     "image": "/images/wp/af4d59-Kassasysteem-Aalst-removebg-.webp",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-haaltert"
-      },
-      {
         "type": "h2",
         "html": "Wat is een kassasysteem?"
       },
@@ -6323,14 +6163,6 @@
     "blocks": [
       {
         "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-herne"
-      },
-      {
-        "type": "p",
         "html": "Het WPOS cloud-kassasysteem Herne is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Herne direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Herne zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan de kassa, maar ook draadloos via WiFi is een optie."
       }
     ],
@@ -6363,14 +6195,6 @@
     "blocks": [
       {
         "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-herzele"
-      },
-      {
-        "type": "p",
         "html": "Het WPOS cloud-kassasysteem Herzele is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Herzele direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Herzele zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan de kassa, maar ook draadloos via WiFi is een optie."
       }
     ],
@@ -6401,14 +6225,6 @@
     "category": "Regio Horebeke",
     "image": "/images/wp/755275-Kassasysteem-Horebeke-removebg-.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-horebeke"
-      },
       {
         "type": "p",
         "html": "Het WPOS cloud-kassasysteem Horebeke is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Horebeke direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Horebeke zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan de kassa, maar ook draadloos via WiFi is een optie."
@@ -6448,14 +6264,6 @@
     "category": "Sectoren",
     "image": "/images/wp/a49255-Kassasysteem-Kantine.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-kantine"
-      },
       {
         "type": "h4",
         "html": "Het perfecte kassasysteem kantine"
@@ -6584,14 +6392,6 @@
     "category": "Beauty & Service",
     "image": "/images/wp/bda25f-POS-systeem-kapsalon-scaled.jpg",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-kapsalon"
-      },
       {
         "type": "h4",
         "html": "Snel en stijlvol werken met een kassasysteem kapsalon"
@@ -6730,14 +6530,6 @@
     "image": "/images/wp/bc6b1e-Kassasysteem-kledingwinkel.jpg",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-kledingwinkel"
-      },
-      {
         "type": "h4",
         "html": "WPOS Cloud-Kassasysteem voor Kledingwinkels"
       },
@@ -6860,14 +6652,6 @@
     "category": "Sectoren",
     "image": "/images/wp/a8c7c4-kassasysteem-koffiebar.jpeg",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-koffiebar"
-      },
       {
         "type": "h4",
         "html": "Het perfect kassasysteem koffiebar"
@@ -7465,14 +7249,6 @@
     "blocks": [
       {
         "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-lede"
-      },
-      {
-        "type": "p",
         "html": "Het WPOS cloud-kassasysteem Lede is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner en lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Lede direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Lede zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan het kassasysteem Lede, maar ook draadloos via WiFi is een optie."
       }
     ],
@@ -7503,14 +7279,6 @@
     "category": "Regio Lennik",
     "image": "/images/wp/8ce57e-Kassasyteem-Lennik-removebg-.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-lennik"
-      },
       {
         "type": "p",
         "html": "Het WPOS cloud-kassasysteem Lennik is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner en lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Lennik direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Lennik zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan het kassasysteem Lennik, maar ook draadloos via WiFi is een optie."
@@ -7986,14 +7754,6 @@
     "blocks": [
       {
         "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-liedekerke"
-      },
-      {
-        "type": "p",
         "html": "Het WPOS cloud-kassasysteem Liedekerke is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Liedekerke direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Liedekerke zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan de kassa, maar ook draadloos via WiFi is een optie."
       }
     ],
@@ -8024,14 +7784,6 @@
     "category": "Regio Lierde",
     "image": "/images/wp/4cd63f-kassasysteem-lierde-removebg-.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-lierde"
-      },
       {
         "type": "p",
         "html": "Het WPOS cloud-kassasysteem Lierde is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Lierde direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Lierde zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan de kassa, maar ook draadloos via WiFi is een optie."
@@ -8508,14 +8260,6 @@
     "image": "/images/wp/83b379-kassasysteem-met-weegschaal-wpos-be.webp",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-met-weegschaal"
-      },
-      {
         "type": "h4",
         "html": "Kassasysteem met weegschaal"
       },
@@ -8664,14 +8408,6 @@
     "category": "Regio Ninove",
     "image": "/images/wp/1605d8-Kassaysteem-Ninove-removebg-.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-Ninove"
-      },
       {
         "type": "h2",
         "html": "Optimalisatie van betaalprocessen in Ninove"
@@ -9639,14 +9375,6 @@
     "image": "/images/wp/bbc0cc-kassasysteem-restaurant-2-scaled.jpg",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-restaurant"
-      },
-      {
         "type": "h4",
         "html": "Kassasysteem restaurant voor efficiëntie en klanttevredenheid"
       },
@@ -9795,14 +9523,6 @@
     "image": "/images/wp/f8ab63-Kassasysteem-Roosdaal-removebg-.webp",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-roosdaal"
-      },
-      {
         "type": "h2",
         "html": "De voordelen van een kassasysteem Roosdaal"
       },
@@ -9939,14 +9659,6 @@
     "image": "/images/wp/a07e18-makeup-artist-applying-makeup-by-brush.jpg",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-schoonheidssalon"
-      },
-      {
         "type": "h4",
         "html": "Slim en stijlvol kassasysteem schoonheidssalon"
       },
@@ -10069,14 +9781,6 @@
     "category": "Regio Sint-Lievens-Houtem",
     "image": "/images/wp/daeb13-Kassasysteem-sint-lievens-houtem-removebg-.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-sint-lievens-houtem"
-      },
       {
         "type": "p",
         "html": "Het WPOS cloud-kassasysteem Sint-Lievens-Houtem is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Sint-Lievens-Houtem direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Sint-Lievens-Houtem zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan de kassa, maar ook draadloos via WiFi is een optie."
@@ -10552,14 +10256,6 @@
     "image": "/images/wp/45f84f-kassasysteem-slagerij-scaled.jpg",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-slagerij"
-      },
-      {
         "type": "h4",
         "html": "WPOS Cloud-Kassasysteem voor Slagerijen"
       },
@@ -10677,14 +10373,6 @@
     "blocks": [
       {
         "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-ternat"
-      },
-      {
-        "type": "p",
         "html": "Het WPOS cloud-kassasysteem Ternat is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner en lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Ternat direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Ternat zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan het kassasysteem Ternat, maar ook draadloos via WiFi is een optie."
       }
     ],
@@ -10722,14 +10410,6 @@
     "category": "Sectoren",
     "image": "/images/wp/eb0fc8-Winkel-en-Webshop.jpg",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-bakkerij"
-      },
       {
         "type": "p",
         "html": "Als winkel of groothandel in de non-foodsector wil je jouw klanten zowel online als offline een moderne en geïntegreerde service bieden. Een goed kassasysteem winkel en webshop is daarbij onmisbaar. WPOS biedt hiervoor een krachtige omnichannel oplossing aan, die specifiek is afgestemd op de noden van de retailsector."
@@ -10832,14 +10512,6 @@
     "blocks": [
       {
         "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-zottegem"
-      },
-      {
-        "type": "p",
         "html": "Het WPOS cloud-kassasysteem Zottegem is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Zottegem direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Zottegem zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan de kassa, maar ook draadloos via WiFi is een optie."
       }
     ],
@@ -10870,14 +10542,6 @@
     "category": "Regio Zwalm",
     "image": "/images/wp/769aaf-Kassasysteem-Zwalm-removebg-preview.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasysteem-zwalm"
-      },
       {
         "type": "p",
         "html": "Het WPOS cloud-kassasysteem Zwalm is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner en lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Zwalm direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Zwalm zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan het kassasysteem Zwalm, maar ook draadloos via WiFi is een optie."
@@ -10918,14 +10582,6 @@
     "category": "Kassasystemen",
     "image": "/images/wp/a9c190-kassa-2dehands.png",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassasystemen-voor-horeca-en-retai"
-      },
       {
         "type": "p",
         "html": "Een kassasysteem voor horeca en retail is onmisbaar voor elk bedrijf dat fysieke producten of diensten verkoopt. Deze systemen helpen niet alleen bij het efficiënt verwerken van betalingen, maar ook bij het bijhouden van inventarissen en het genereren van verkooprapporten. Met een kassasysteem voor horeca en retail kun je bovendien je klantenservice verbeteren en je operationele efficiëntie verhogen."
@@ -11094,14 +10750,6 @@
     "category": "Regio Affligem",
     "image": "/images/wp/3efa15-Kassasyteem-Affligem-removebg.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ kassaysteem-affligem"
-      },
       {
         "type": "p",
         "html": "Het WPOS cloud-kassasysteem Affligem is de gepaste oplossing voor horeca, catering of winkel.<br />Voor de horeca zijn er talloze mogelijkheden zoals tafelbeheer, beheer van meerdere ruimtes (zoals terras, zaal,…), orders in wacht, supplementen (zoals sausjes), menu’s, keukenberichtjes, orders in planning, meerdere betaalmethodes, cadeaubonnen, spaarkaarten, enz…<br />Voor retail is de kassa verbonden met een scanner lees je supersnel de barcodes van je artikelen en is afrekenen met de klant een kwestie van seconden.<br />Ook je voorraad wordt direct bijgewerkt zodat je op elk ogenblik kan nagaan of een artikel nog in voorraad is.<br />Een nieuwe klant aanmaken kan ook rechtstreeks op de kassa, evenals dat je die klant eventueel een vast kortingspercentage kan toekennen.<br />Artikelen in promotie of solden zetten kan je eveneens in een oogwenk doen voor een bepaalde periode.<br />Heb je meerdere vestigingen dan kan je met ons kassasysteem Affligem direct nagaan of een bepaald product nog op voorraad is in een ander filiaal.<br />Via het webpanel van het kassasysteem Affligem zie je ook direct alle kassastickets, tussentijdse totalen, detail van verkochte producten van om het even waar je op dat ogenblik bent.<br />Bonprinters, ticketprinters en labelprinters kunnen rechtstreeks aangesloten worden aan de kassa, maar ook draadloos via WiFi is een optie."
@@ -11628,14 +11276,6 @@
     "image": "/images/pos-terminal.png",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ offerte"
-      },
-      {
         "type": "h2",
         "html": "Vul aub onderstaande velden in"
       },
@@ -11675,14 +11315,6 @@
     "category": "Over WPOS",
     "image": "/images/wp/c34f0e-Brand-1.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ ons-servicegebied"
-      },
       {
         "type": "h4",
         "html": "WPOS service gebied"
@@ -11939,14 +11571,6 @@
     "image": "/images/wp/70a71b-pos.png",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ over-wpos"
-      },
-      {
         "type": "h4",
         "html": "WPOS is de afkorting van WeCreating Point Of Sale"
       },
@@ -12126,14 +11750,6 @@
     "image": "/images/wp/691065-Aures-Nino-IIt.webp",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ pos-hardware-kassasystemen"
-      },
-      {
         "type": "h4",
         "html": "All-in-one kassassystemen"
       },
@@ -12311,14 +11927,6 @@
     "image": "/images/wp/5e2476-FEC-XP-3685-2-removebg-preview.png",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ pos-software"
-      },
-      {
         "type": "h4",
         "html": "<strong>W</strong>POS Cloud Pos 2024"
       },
@@ -12478,14 +12086,6 @@
     "image": "/images/wp/f087a5-tweedehands-kassa-kopen-transprant.webp",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ pos-systeem"
-      },
-      {
         "type": "h4",
         "html": "Wat is een POS systeem en waarom heeft jouw zaak het nodig?"
       },
@@ -12625,14 +12225,6 @@
     "category": "Kassasystemen",
     "image": "/images/pos-terminal.png",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ prijzen-kassasysteem"
-      },
       {
         "type": "h4",
         "html": "Wat zijn de prijzen kassasysteem huren of kopen?"
@@ -12848,14 +12440,6 @@
     "image": "/images/wp/7483c1-pos-promote.webp",
     "blocks": [
       {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ promotie"
-      },
-      {
         "type": "h4",
         "html": "WPOS heeft momenteel een super voordelige aanbieding voor horeca zaken zoals die van jou, echter beperkt in tijd én in aantal:"
       },
@@ -12970,14 +12554,6 @@
     "category": "POS Hardware",
     "image": "/images/wp/0cf33e-Star-MCPrint3-Black-1.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ thermische-printers"
-      },
       {
         "type": "h4",
         "html": "Hoe werkt een thermische printer?"
@@ -13211,14 +12787,6 @@
     "category": "POS Hardware",
     "image": "/images/wp/1d58dd-Touchscreen-kassa-Transprant.webp",
     "blocks": [
-      {
-        "type": "p",
-        "html": "Home"
-      },
-      {
-        "type": "p",
-        "html": "/ touchscreen-kassa"
-      },
       {
         "type": "h2",
         "html": "Maximaliseer je efficiëntie met een touchscreen kassa van WPOS"
